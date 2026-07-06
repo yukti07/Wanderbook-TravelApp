@@ -1,0 +1,56 @@
+[
+  {
+    "id": "goa",
+    "name": "Goa",
+    "country": "India",
+    "description": "Sun-soaked beaches, Portuguese heritage, buzzing nightlife and laid-back shacks along the Arabian Sea.",
+    "imageUrl": "https://picsum.photos/seed/goa/800/500",
+    "rating": 4.6,
+    "climate": "Tropical"
+  },
+  {
+    "id": "manali",
+    "name": "Manali",
+    "country": "India",
+    "description": "A Himalayan resort town framed by snow-capped peaks, pine forests and the rushing Beas river.",
+    "imageUrl": "https://picsum.photos/seed/manali/800/500",
+    "rating": 4.7,
+    "climate": "Alpine"
+  },
+  {
+    "id": "jaipur",
+    "name": "Jaipur",
+    "country": "India",
+    "description": "The Pink City of Rajasthan, famed for majestic forts, ornate palaces and vibrant bazaars.",
+    "imageUrl": "https://picsum.photos/seed/jaipur/800/500",
+    "rating": 4.5,
+    "climate": "Arid"
+  },
+  {
+    "id": "kerala",
+    "name": "Kerala",
+    "country": "India",
+    "description": "Serene backwaters, emerald tea plantations, houseboats and palm-fringed coastline in God's Own Country.",
+    "imageUrl": "https://picsum.photos/seed/kerala/800/500",
+    "rating": 4.8,
+    "climate": "Tropical"
+  },
+  {
+    "id": "coorg",
+    "name": "Coorg",
+    "country": "India",
+    "description": "Misty coffee-country hills, cascading waterfalls and spice plantations in the Western Ghats.",
+    "imageUrl": "https://picsum.photos/seed/coorg/800/500",
+    "rating": 4.4,
+    "climate": "Temperate"
+  },
+  {
+    "id": "rishikesh",
+    "name": "Rishikesh",
+    "country": "India",
+    "description": "Yoga capital on the banks of the Ganges, gateway to the Himalayas and white-water rafting.",
+    "imageUrl": "https://picsum.photos/seed/rishikesh/800/500",
+    "rating": 4.5,
+    "climate": "Subtropical"
+  }
+]

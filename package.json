@@ -1,0 +1,14 @@
+{
+  "name": "travel-assessment",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WanderBook — Senior Frontend Engineer assessment (React + Node/Express)",
+  "scripts": {
+    "dev": "concurrently -n server,client -c blue,green \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "start": "npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
